@@ -1,0 +1,4 @@
+# One authorised asset per line (domain, IP or CIDR).
+# Only list targets you have WRITTEN permission to test (e.g. your own lab).
+lab.example.local
+192.168.56.0/24

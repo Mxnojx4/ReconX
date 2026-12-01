@@ -1,0 +1,16 @@
+[project]
+name = "reconx"
+version = "0.1.0"
+description = "Scope-enforced reconnaissance automation framework for authorised testing"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+reconx = "reconx.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["reconx*"]
